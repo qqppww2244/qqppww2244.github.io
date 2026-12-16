@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://qqppww2244.github.io/maga/sitemap.xml
+Sitemap: https://qqppww2244.github.io/susang1/sitemap.xml
